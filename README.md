@@ -1,0 +1,1 @@
+Este repositorio fue creado como evidencia de la Guía 7 del SENA para practicar el manejo de Git y GitHub. Durante esta actividad se realizaron operaciones de inicialización del repositorio, control de versiones mediante commits y sincronización con GitHub.
