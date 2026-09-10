@@ -1,0 +1,163 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.smartbuy-app {
+  min-height: 100vh;
+}
+
+.smartbuy-header {
+  background: linear-gradient(135deg, #0d47a1, #1565c0);
+  color: white;
+  padding: 24px 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.smartbuy-header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.smartbuy-header p {
+  margin: 6px 0 0;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.contenido {
+  width: min(1200px, 94%);
+  margin: 32px auto;
+}
+
+.titulo-seccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.titulo-seccion h2 {
+  margin: 0;
+  color: #0d47a1;
+  font-size: 26px;
+}
+
+.titulo-seccion p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+.tabla-contenedor {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background: #eaf2ff;
+  color: #0d47a1;
+  font-weight: 700;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  vertical-align: middle;
+}
+
+.acciones {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.formulario-producto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulario-producto label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 4px;
+}
+
+.formulario-producto .p-inputtext,
+.formulario-producto .p-inputnumber,
+.formulario-producto .p-inputnumber-input {
+  width: 100%;
+}
+
+.p-dialog .p-dialog-header {
+  background: #f8fbff;
+  color: #0d47a1;
+}
+
+.p-dialog .p-dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.p-button {
+  border-radius: 8px;
+}
+
+.p-button:not(.p-button-outlined) {
+  background: #1565c0;
+  border-color: #1565c0;
+}
+
+.p-button:not(.p-button-outlined):hover {
+  background: #0d47a1;
+  border-color: #0d47a1;
+}
+
+@media (max-width: 768px) {
+  .smartbuy-header {
+    padding: 20px;
+  }
+
+  .smartbuy-header h1 {
+    font-size: 25px;
+  }
+
+  .contenido {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .titulo-seccion {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .titulo-seccion .p-button {
+    width: 100%;
+  }
+
+  .tabla-contenedor {
+    padding: 10px;
+  }
+}
